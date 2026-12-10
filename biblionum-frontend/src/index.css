@@ -1,0 +1,33 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@plugin "daisyui/theme" {
+  name: "campuslib";
+  default: true;
+  color-scheme: light;
+
+  --color-primary: #2F6B3E;
+  --color-primary-content: #FFFFFF;
+
+  --color-secondary: #F0C240;
+  --color-secondary-content: #2B2200;
+
+  --color-accent: #C0392B;
+  --color-accent-content: #FFFFFF;
+
+  --color-neutral: #1B2B1E;
+  --color-neutral-content: #FFFFFF;
+
+  --color-base-100: #FFFFFF;
+  --color-base-200: #FBF8EE;
+  --color-base-300: #F0EAD6;
+  --color-base-content: #1B2B1E;
+
+ --radius-field: 0.75rem;
+--radius-box: 1.25rem;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
